@@ -1,0 +1,19 @@
+# Core dependencies
+speechrecognition==3.10.0
+pyttsx3==2.90
+requests==2.31.0
+python-dotenv==1.0.0
+wikipedia==1.4.0
+pywhatkit==5.4
+psutil==5.9.5
+pyjokes==0.6.0
+PyAudio==0.2.14
+
+# Novas funcionalidades
+pycaw==20240605          # Controle de volume Windows
+comtypes==1.4.10         # Necessário para pycaw
+wmi==1.5.1               # Controle de brilho Windows
+pyautogui==0.9.54        # Captura de tela
+
+# Built-in modules (não precisam instalar):
+# datetime, webbrowser, os, sys, subprocess, json, random, time, urllib.parse, re, threading, pathlib
